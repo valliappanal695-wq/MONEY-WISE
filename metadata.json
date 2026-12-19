@@ -1,0 +1,6 @@
+{
+  "name": "MoneyWise",
+  "description": "Story-based interactive financial literacy simulator with dynamic budgeting, Tamil and English AI learning assistant, four playable financial stories, quizzes, and hackathon evaluation overview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
